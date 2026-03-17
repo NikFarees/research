@@ -33,7 +33,7 @@ class UserChart extends ChartWidget
 
     protected function getType(): string
     {
-        return 'bar';
+        return 'pie';
     }
 
     protected function getOptions(): array
@@ -41,15 +41,7 @@ class UserChart extends ChartWidget
         return [
             'plugins' => [
                 'datalabels' => [
-                    'display' => true,
-                    'anchor' => 'center',
-                    'align' => 'center',
-                    'offset' => 0,
-                    'color' => '#ffffff',
-                    'font' => [
-                        'weight' => 'bold',
-                        'size' => 13,
-                    ],
+                    'display' => false,
                 ],
             ],
         ];
